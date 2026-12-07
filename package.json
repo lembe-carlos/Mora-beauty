@@ -1,0 +1,9 @@
+{
+  "name": "mora-beauty",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Mora Beauty - Sublimez votre beauté. Réservation, boutique, gestion du salon et caisse.",
+  "engines": { "node": ">=22.5" },
+  "scripts": { "start": "node server.js", "test": "node --test test/app.test.js test/stockage.test.js" },
+  "dependencies": { "pg": "^8.11.0" }
+}
